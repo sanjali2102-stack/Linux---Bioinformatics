@@ -1,0 +1,6 @@
+Sample_ID    Tissue    Condition
+S1           Breast    Control
+S2           Breast    Tumour
+S3           Breast    Tumour
+S4           Breast    Control
+S5    Breast    Control
